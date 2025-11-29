@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mashmata Investment Co. Ltd - Quality Supplies & Services in Tanzania</title>
+    <meta name="description" content="Leading Tanzanian supplier of building materials, office supplies, Twyford tiles, clearing & forwarding, and business consulting services in Mwanza and Dar es Salaam.">
+    <meta name="keywords" content="Tanzania General Supplies, Mwanza Building Materials, Twyford Tiles Tanzania, Tanzania Clearing and Forwarding, Office Supplies Tanzania">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #1a4d7a;
+            --secondary-color: #d4af37;
+            --accent-color: #0e2f4d;
+            --text-dark: #2c3e50;
+            --text-light: #ffffff;
+            --bg-light: #f8f9fa;
+            --border-color: #e0e0e0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+        
+        .logo-img {
+            height: 50px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        .nav-menu a:hover {
+            color: var(--secondary-color);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-light);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            color: var(--text-light);
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".1" fill="%23ffffff"></path></svg>') no-repeat bottom;
+            background-size: cover;
+            opacity: 0.1;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: var(--accent-color);
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            animation: fadeInUp 1s ease 0.4s both;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .cta-button:hover {
+            background: #c9a333;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        /* Section Titles */
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--secondary-color);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            border-top: 4px solid var(--secondary-color);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Why Choose Us */
+        .why-choose {
+            background: var(--bg-light);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            transition: all 0.3s;
+        }
+
+        .feature-item:hover {
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .feature-item h3 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Partners Section */
+        .partners {
+            background: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .partners-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .partner-logo {
+            padding: 1.5rem 2rem;
+            background: var(--bg-light);
+            border-radius: 10px;
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 1.3rem;
+            transition: all 0.3s;
+            border: 2px solid var(--border-color);
+        }
+
+        .partner-logo:hover {
+            transform: scale(1.05);
+            border-color: var(--secondary-color);
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .stat-box {
+            background: var(--primary-color);
+            color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .contact-info {
+            background: var(--primary-color);
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+        }
+
+        .contact-info h3 {
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-item-icon {
+            font-size: 1.5rem;
+            margin-right: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid var(--border-color);
+            border-radius: 5px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-button {
+            background: var(--secondary-color);
+            color: var(--accent-color);
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            width: 100%;
+        }
+
+        .submit-button:hover {
+            background: #c9a333;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--accent-color);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary-color);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.8;
+        }
+
+        /* Page Sections */
+        .page-section {
+            display: none;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--primary-color);
+                padding: 1rem 2rem;
+                gap: 1rem;
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .about-content,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid,
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: #4CAF50;
+            color: white;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="Mashmata Investment Logo" class="logo-img">
+                <span>MASHMATA INVESTMENT</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                <li><a href="#" onclick="showPage('services')">Services</a></li>
+                <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- HOME PAGE -->
+    <div id="home" class="page-section active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Your Trusted Partner for Quality Supplies & Services in Tanzania</h1>
+                <p>Comprehensive business solutions from general supplies to consulting, serving Mwanza and Dar es Salaam with excellence.</p>
+                <a href="#" onclick="showPage('contact')" class="cta-button">Request a Quote</a>
+            </div>
+        </section>
+
+        <!-- Featured Services -->
+        <section class="container">
+            <h2 class="section-title">Our Core Services</h2>
+            <p class="section-subtitle">Delivering quality products and reliable services across Tanzania</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>General Supplies</h3>
+                    <p>Complete range of hardware, plumbing materials, building supplies, office stationeries, and furniture for all your business needs.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Ceramic Trust Supplies</h3>
+                    <p>Authorized supplier of premium Twyford and Indian Tiles. Quality ceramic products for residential and commercial projects.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Clearing & Forwarding</h3>
+                    <p>Professional logistics solutions including customs clearance, freight forwarding, and supply chain management services.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-choose">
+            <div class="container">
+                <h2 class="section-title">Why Choose Mashmata Investment</h2>
+                <p class="section-subtitle">Built on trust, quality, and commitment to Tanzanian businesses</p>
+                
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">✓</div>
+                        <h3>Proven Track Record</h3>
+                        <p>Years of successful tender participation and project delivery across Tanzania</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">🏆</div>
+                        <h3>Quality Assurance</h3>
+                        <p>Authorized distributor of trusted brands like Twyford and Indian Tiles</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">📍</div>
+                        <h3>Local Expertise</h3>
+                        <p>Deep understanding of Tanzanian market with offices in Mwanza and Dar es Salaam</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">🤝</div>
+                        <h3>Reliable Service</h3>
+                        <p>Dedicated to timely delivery and exceptional customer satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trusted Partners -->
+        <section class="partners">
+            <div class="container">
+                <h2 class="section-title">Our Trusted Suppliers</h2>
+                <p class="section-subtitle">We partner with leading brands to deliver quality products</p>
+                
+                <div class="partners-grid">
+                    <div class="partner-logo">TWYFORD</div>
+                    <div class="partner-logo">INDIAN TILES</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ABOUT PAGE -->
+    <div id="about" class="page-section">
+        <section class="container">
+            <h2 class="section-title">About Mashmata Investment Co. Ltd</h2>
+            <p class="section-subtitle">Your partner in growth and success</p>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who We Are</h3>
+                    <p>Mashmata Investment and General Supplies Limited is a dynamic Tanzanian company dedicated to providing comprehensive business and general supplies services. Headquartered in Mwanza with extended operations in Dar es Salaam, we serve government agencies, construction firms, institutions, SMEs, and individual customers throughout Tanzania.</p>
+                    
+                    <h3>Our Mission</h3>
+                    <p>To be the most trusted supplier of quality products and services in Tanzania, supporting the growth and success of our clients through reliable delivery, competitive pricing, and exceptional customer service.</p>
+                    
+                    <h3>Our Vision</h3>
+                    <p>To become Tanzania's leading integrated supplier, recognized for excellence in product quality, service delivery, and contribution to national development through active participation in public tenders and projects.</p>
+                    
+                    <h3>Our Commitment</h3>
+                    <p>We are committed to sourcing only the highest quality products from trusted manufacturers, maintaining competitive prices, ensuring timely delivery, and building long-term relationships with our clients based on trust and reliability.</p>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">2</div>
+                        <div>Major Cities</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">100+</div>
+                        <div>Satisfied Clients</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">5+</div>
+                        <div>Core Services</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">24/7</div>
+                        <div>Support Available</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- SERVICES PAGE -->
+    <div id="services" class="page-section">
+        <section class="container">
+            <h2 class="section-title">Our Comprehensive Services</h2>
+            <p class="section-subtitle">End-to-end solutions for your business needs</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>General Supplies</h3>
+                    <p><strong>Hardware & Building Materials:</strong> Complete range of construction materials, tools, cement, steel, and building supplies for residential and commercial projects.</p>
+                    <p><strong>Plumbing Supplies:</strong> Pipes, fittings, valves, water tanks, and all plumbing essentials from trusted manufacturers.</p>
+                    <p><strong>Office Stationeries:</strong> Complete office supplies including paper products, writing instruments, filing systems, and organizational tools.</p>
+                    <p><strong>Office Furniture:</strong> Quality desks, chairs, cabinets, conference tables, and complete office furnishing solutions.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Ceramic Tiles Trust Supplies</h3>
+                    <p>As an authorized distributor, we supply premium ceramic products including:</p>
+                    <p><strong>Twyford Products:</strong> High-quality bathroom fixtures, sanitary ware, and ceramic accessories renowned for durability and elegance.</p>
+                    <p><strong>Indian Tiles:</strong> Extensive collection of floor tiles, wall tiles, decorative tiles, and specialized ceramic products for all applications.</p>
+                    <p>Perfect for residential homes, commercial buildings, hotels, and institutional facilities.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Clearing & Forwarding</h3>
+                    <p>Professional logistics and supply chain solutions including:</p>
+                    <p>• Customs clearance and documentation</p>
+                    <p>• Freight forwarding (sea and air)</p>
+                    <p>• Import/export processing</p>
+                    <p>• Warehousing and distribution</p>
+                    <p>• Supply chain consultation</p>
+                    <p>We ensure your goods move smoothly through ports and customs with minimal delays.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Car Rental Services</h3>
+                    <p>Reliable vehicle rental solutions for business and personal needs:</p>
+                    <p>• Well-maintained fleet of vehicles</p>
+                    <p>• Short-term and long-term rentals</p>
+                    <p>• Corporate packages available</p>
+                    <p>• Flexible rental terms</p>
+                    <p>• Professional service and support</p>
+                    <p>Whether for business travel, events, or projects, we have the right vehicle for you.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Business & Tax Consulting</h3>
+                    <p>Expert guidance to help your business thrive:</p>
+                    <p><strong>Business Consulting:</strong> Strategic planning, operational efficiency, market analysis, and growth strategies tailored to Tanzanian business environment.</p>
+                    <p><strong>Tax Consulting:</strong> Tax planning, compliance support, advisory services, and representation to ensure your business meets all regulatory requirements.</p>
+                    <p>Our consultants bring local expertise and practical solutions to your business challenges.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon"></div>
+                    <h3>Tender Participation</h3>
+                    <p>Experienced in government and institutional tenders:</p>
+                    <p>• Public procurement participation</p>
+                    <p>• Project supply and delivery</p>
+                    <p>• Institutional partnerships</p>
+                    <p>• Contract fulfillment expertise</p>
+                    <p>We understand the tender process and have a proven track record of successful project completion for government agencies and institutions across Tanzania.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- CONTACT PAGE -->
+    <div id="contact" class="page-section">
+        <section class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">We're here to help with your supply and service needs</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div>
+                            <strong>Mwanza Office (Headquarters)</strong><br>
+                            Rwagasore Street, Rock City Mall, Wing C<br>
+                            Mwanza, Tanzania
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div>
+                            <strong>Dar es Salaam Office</strong><br>
+                            Extended Operations<br>
+                            Dar es Salaam, Tanzania
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div>
+                            <strong>Phone Numbers</strong><br>
+                            0757 060 566<br>
+                            0763 422 006
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div>
+                            <strong>Email</strong><br>
+                            info@mashmatainvestment.co.tz
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🕒</div>
+                        <div>
+                            <strong>Business Hours</strong><br>
+                            Monday - Friday: 8:00 AM - 5:00 PM<br>
+                            Saturday: 9:00 AM - 1:00 PM<br>
+                            Sunday: Closed
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <div class="success-message" id="successMessage">
+                        Thank you! Your message has been sent successfully. We'll get back to you soon.
+                    </div>
+                    
+                    <form onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="general">General Supplies</option>
+                                <option value="ceramic">Ceramic Tiles Trust Supplies</option>
+                                <option value="clearing">Clearing & Forwarding</option>
+                                <option value="rental">Car Rental</option>
+                                <option value="consulting">Business & Tax Consulting</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Mashmata Investment Co. Ltd</h3>
+                <p>Your trusted partner for quality supplies and services across Tanzania.</p>
+                <p style="margin-top: 1rem;">
+                    <strong>Headquarters:</strong> Mwanza<br>
+                    Rwagasore Street, Rock City Mall, Wing C
+                </p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                    <li><a href="#" onclick="showPage('services')">Services</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>General Supplies</li>
+                    <li>Ceramic Trust Supplies</li>
+                    <li>Clearing & Forwarding</li>
+                    <li>Car Rental</li>
+                    <li>Business Consulting</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📞 0757 060 566</p>
+                <p>📞 0763 422 006</p>
+                <p>📧 info@mashmatainvestment.co.tz</p>
+                <p>🌐 Serving Mwanza & Dar es Salaam</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Mashmata Investment Co. Ltd. All rights reserved. | Authorized Twyford & Indian Tiles Distributor</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Page Navigation
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page-section');
+            pages.forEach(page => page.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            
+            // Close mobile menu if open
+            document.getElementById('navMenu').classList.remove('active');
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+
+        // Form Submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Show success message
+            const successMsg = document.getElementById('successMessage');
+            successMsg.classList.add('show');
+            
+            // Reset form
+            event.target.reset();
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                successMsg.classList.remove('show');
+            }, 5000);
+            
+            return false;
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const element = document.querySelector(href);
+                    if (element) {
+                        element.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
